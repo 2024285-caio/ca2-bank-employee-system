@@ -12,3 +12,5 @@ Thumbs.db
 
 # Archives
 *.zip
+build/
+dist/
