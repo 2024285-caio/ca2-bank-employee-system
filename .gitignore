@@ -1,0 +1,14 @@
+# Compiled Java bytecode
+bin/
+*.class
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+nbproject/private/
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip

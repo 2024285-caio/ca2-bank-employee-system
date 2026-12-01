@@ -1,0 +1,47 @@
+First name,Last name,Gender,Email,Salary,Department,Position,Job title,Company
+Kate,Summer,Female,ksummer@emeraldtrustbank.ie,20000.00,IT & Digital Banking,senior,Digital Banking Lead,Emerald Trust Bank
+Ken,Winter,Male,kwinter@emeraldtrustbank.ie,15000.00,IT & Digital Banking,middle,Backend Developer,Emerald Trust Bank
+James,Anderson,Male,janderson@emeraldtrustbank.ie,80000.00,Retail & Sales,,Manager,Emerald Trust Bank
+Sarah,Johnson,Female,sjohnson@emeraldtrustbank.ie,3500.50,HR,,Assistant Manager,Emerald Trust Bank
+John,Smith,Male,jsmith@emeraldtrustbank.ie,48000.00,Finance,,Senior Manager,Emerald Trust Bank
+Emily,Brown,Female,ebrown@emeraldtrustbank.ie,2700.75,Marketing,middle,Marketing Specialist,Emerald Trust Bank
+Michael,Williams,Male,mwilliams@emeraldtrustbank.ie,5500.30,IT & Digital Banking,intern,Junior Clerk,Emerald Trust Bank
+Sophia,Taylor,Female,staylor@emeraldtrustbank.ie,4400.20,IT & Digital Banking,junior,Client Relations Coordinator,Emerald Trust Bank
+David,Wilson,Male,dwilson@emeraldtrustbank.ie,51000.00,IT & Digital Banking,senior,Full-stack Developer,Emerald Trust Bank
+Olivia,Martinez,Female,omartinez@emeraldtrustbank.ie,3200.45,Accounting,contract,Junior Bookkeeper,Emerald Trust Bank
+Ethan,Anderson,Male,eanderson@emeraldtrustbank.ie,6200.00,Finance,senior,Finance Analyst,Emerald Trust Bank
+Mia,Clark,Female,mclark@emeraldtrustbank.ie,4800.35,Operations,middle,Operations Officer,Emerald Trust Bank
+John,Anderson,Male,janderson2@emeraldtrustbank.ie,60000.00,Retail & Sales,,Manager,Emerald Trust Bank
+Sam,Johnson,Female,sjohnson2@emeraldtrustbank.ie,3500.50,HR,,Manager,Emerald Trust Bank
+John,Brown,Male,jbrown@emeraldtrustbank.ie,9000.00,Finance,,Manager,Emerald Trust Bank
+Emma,Brown,Female,ebrown2@emeraldtrustbank.ie,2200.75,Marketing,junior,Marketing Specialist,Emerald Trust Bank
+Max,Williams,Male,mwilliams2@emeraldtrustbank.ie,5200.30,IT & Digital Banking,intern,Support Clerk,Emerald Trust Bank
+Sonya,Taylor,Female,staylor2@emeraldtrustbank.ie,4200.20,Customer Service,junior,Client Relations Coordinator,Emerald Trust Bank
+Denis,Wilson,Male,dwilson2@emeraldtrustbank.ie,61000.00,IT & Digital Banking,,Manager,Emerald Trust Bank
+Olga,Martinez,Female,omartinez2@emeraldtrustbank.ie,3300.45,Accounting,contract,Junior Bookkeeper,Emerald Trust Bank
+Ed,Anderson,Male,eanderson2@emeraldtrustbank.ie,6200.00,Finance,senior,Finance Analyst,Emerald Trust Bank
+Milla,Clark,Female,mclark2@emeraldtrustbank.ie,4900.35,Operations,middle,Operations Officer,Emerald Trust Bank
+Sophia,Lopez,Female,slopez@emeraldtrustbank.ie,2200.00,Retail & Sales,junior,Branch Teller,Emerald Trust Bank
+Benjamin,Hill,Male,bhill@emeraldtrustbank.ie,27000.00,Customer Service,,Head Manager,Emerald Trust Bank
+Jessica,Lee,Female,jlee@emeraldtrustbank.ie,70000.00,IT & Digital Banking,,Senior Manager,Emerald Trust Bank
+Daniel,Walker,Male,dwalker@emeraldtrustbank.ie,5300.20,Operations,intern,Branch Clerk,Emerald Trust Bank
+Eleanor,Harris,Female,eharris@emeraldtrustbank.ie,3100.75,Marketing,contract,Marketing Specialist,Emerald Trust Bank
+Chris,Evans,Male,cevans@emeraldtrustbank.ie,2200.50,Customer Service,intern,Client Relations Coordinator,Emerald Trust Bank
+Alex,Turner,Male,aturner@emeraldtrustbank.ie,4800.40,IT & Digital Banking,middle,Backend Developer,Emerald Trust Bank
+Nina,Holmes,Female,nholmes@emeraldtrustbank.ie,3300.65,Finance,contract,Credit Analyst,Emerald Trust Bank
+Victor,Stewart,Male,vstewart@emeraldtrustbank.ie,5500.80,IT & Digital Banking,senior,Frontend Developer,Emerald Trust Bank
+Lucy,Bennett,Female,lbennett@emeraldtrustbank.ie,2700.45,HR,junior,HR Specialist,Emerald Trust Bank
+Oscar,Reed,Male,oreed@emeraldtrustbank.ie,4400.35,Accounting,contract,Bookkeeper,Emerald Trust Bank
+Lana,Parker,Female,lparker@emeraldtrustbank.ie,6200.00,Marketing,senior,Digital Strategist,Emerald Trust Bank
+Harry,Cooper,Male,hcooper@emeraldtrustbank.ie,5100.90,Retail & Sales,junior,Loan Officer,Emerald Trust Bank
+Isla,Fisher,Female,ifisher@emeraldtrustbank.ie,4100.60,Operations,middle,Compliance Officer,Emerald Trust Bank
+Leo,Wright,Male,lwright@emeraldtrustbank.ie,8000.25,IT & Digital Banking,senior,Security Engineer,Emerald Trust Bank
+Eva,Mitchell,Female,emitchell@emeraldtrustbank.ie,2500.45,Customer Service,junior,Client Relations Specialist,Emerald Trust Bank
+Ryan,Carter,Male,rcarter@emeraldtrustbank.ie,5200.80,Operations,middle,Risk Analyst,Emerald Trust Bank
+Holly,Brooks,Female,hbrooks@emeraldtrustbank.ie,2800.35,IT & Digital Banking,junior,Mobile Banking Developer,Emerald Trust Bank
+Daniel,Gray,Male,dgray@emeraldtrustbank.ie,3500.60,Retail & Sales,,Team Lead,Emerald Trust Bank
+Layla,Jones,Female,ljones@emeraldtrustbank.ie,1400.50,Finance,junior,Bookkeeper,Emerald Trust Bank
+Sebastian,Morgan,Male,smorgan@emeraldtrustbank.ie,2900.40,HR,contract,HR Analyst,Emerald Trust Bank
+Elena,Scott,Female,escott@emeraldtrustbank.ie,4600.30,IT & Digital Banking,senior,Full-stack Developer,Emerald Trust Bank
+Finn,Walker,Male,fwalker@emeraldtrustbank.ie,2200.45,Customer Service,intern,Support Clerk,Emerald Trust Bank
+Amelia,King,Female,aking@emeraldtrustbank.ie,5200.60,Marketing,middle,Marketing Specialist,Emerald Trust Bank
