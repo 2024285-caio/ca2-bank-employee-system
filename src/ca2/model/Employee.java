@@ -2,10 +2,8 @@ package ca2.model;
 
 import java.util.Objects;
 
-/**
- * MODEL - Represents a single employee or applicant at Emerald Trust Bank.
- * Stores Name, Manager Type, and Department as required by the CA2 brief.
- */
+// model class for one bank employee, stores only what the assignment asks:
+// name, manager type, and department
 public class Employee {
     private final String firstName;
     private final String lastName;
@@ -33,7 +31,7 @@ public class Employee {
         return lastName;
     }
 
-    /** Full name used as the sorting and binary search key. */
+    // full name used as key for sorting and binary search
     public String getFullName() {
         return firstName + " " + lastName;
     }
