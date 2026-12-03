@@ -1,6 +1,7 @@
 package ca2.algorithms;
 
 import ca2.model.Employee;
+import ca2.model.Employee;
 import java.util.ArrayList;
 import java.util.List;
 
