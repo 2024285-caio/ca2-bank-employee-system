@@ -1,9 +1,6 @@
 package ca2.model;
 
-/**
- * MODEL - Menu options defined as an Enum so the terminal UI and controller
- * avoid magic numbers and iterate cleanly over all available actions.
- */
+// enum for all menu options so we dont use random numbers in switch/if
 public enum MenuOption {
     SORT(1, "SORT (Alphabetical A-Z, first 20)"),
     SEARCH(2, "SEARCH (Find employee details)"),
@@ -27,10 +24,7 @@ public enum MenuOption {
         return label;
     }
 
-    /**
-     * Parses user input by menu number (1-5) or enum/command name.
-     * Returns null if the input does not match any menu option.
-     */
+    // convert what user typed (number 1-5 or text) into MenuOption, or null if wrong
     public static MenuOption fromInput(String input) {
         if (input == null) {
             return null;
@@ -40,6 +34,7 @@ public enum MenuOption {
             return null;
         }
 
+        // first try if user typed a number like 1, 2, 3...
         try {
             int number = Integer.parseInt(trimmed);
             for (MenuOption option : values()) {
@@ -49,7 +44,7 @@ public enum MenuOption {
             }
             return null;
         } catch (NumberFormatException ignored) {
-            // Try matching by enum name or label below
+            // not a number, try matching text below
         }
 
         String normalized = trimmed.replace(' ', '_').toUpperCase();
