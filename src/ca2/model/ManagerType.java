@@ -1,9 +1,7 @@
 package ca2.model;
 
-/**
- * MODEL - Valid Manager Types within Emerald Trust Bank.
- * Rank 1 represents the highest leadership tier.
- */
+// enum with all manager types we can have in the bank
+// rank 1 is top boss, rank 6 is normal staff
 public enum ManagerType {
     HEAD_MANAGER("Head Manager", 1),
     SENIOR_MANAGER("Senior Manager", 2),
@@ -28,7 +26,7 @@ public enum ManagerType {
         return rank;
     }
 
-    /** Maps a job title from Applicants_Form.txt to its corresponding ManagerType. */
+    // match job title from the txt file to one of the enum values
     public static ManagerType fromJobTitle(String jobTitle) {
         if (jobTitle == null || jobTitle.trim().isEmpty()) {
             return NON_MANAGER;
@@ -42,10 +40,7 @@ public enum ManagerType {
         return NON_MANAGER;
     }
 
-    /**
-     * Validates and converts user input (1-based number or exact label).
-     * Returns null if the Manager Type does not exist.
-     */
+    // check what user typed (number 1-6 or name) and return null if invalid
     public static ManagerType fromInput(String input) {
         if (input == null || input.trim().isEmpty()) {
             return null;
@@ -58,7 +53,7 @@ public enum ManagerType {
             }
             return null;
         } catch (NumberFormatException ignored) {
-            // Fall through to label check
+            // not a number, try matching the text name below
         }
         for (ManagerType type : values()) {
             if (type.label.equalsIgnoreCase(text)) {
