@@ -1,9 +1,7 @@
 package ca2.model;
 
-/**
- * MODEL - Valid Departments in Emerald Trust Bank.
- * Used to validate both loaded CSV records and new user input.
- */
+// enum with all valid departments of Emerald Trust Bank
+// used to validate both the txt file and new employee input
 public enum Department {
     FINANCE("Finance"),
     ACCOUNTING("Accounting"),
@@ -24,10 +22,7 @@ public enum Department {
         return label;
     }
 
-    /**
-     * Validates user input (1-based menu number or exact department name).
-     * Returns null if the department does not exist.
-     */
+    // check user input (number 1-8 or department name) and return null if invalid
     public static Department fromInput(String input) {
         if (input == null || input.trim().isEmpty()) {
             return null;
@@ -40,7 +35,7 @@ public enum Department {
             }
             return null;
         } catch (NumberFormatException ignored) {
-            // Fall through to label check
+            // not a number, try matching department name below
         }
         for (Department dept : values()) {
             if (dept.label.equalsIgnoreCase(text)) {
